@@ -1,4 +1,7 @@
 # SVN Tree
+> **This is a fork of [codetypess/vscode-svn-tree](https://github.com/codetypess/vscode-svn-tree).**
+> It adds support for using an **external diff tool**.
+> The change has been submitted upstream: [pull request #3](https://github.com/codetypess/vscode-svn-tree/pull/3).
 
 SVN Tree adds a focused Subversion workflow to Visual Studio Code. It integrates SVN working copies into the Source Control view, keeps diffs inside the editor, and exposes repository-aware actions for day-to-day maintenance, history inspection, and conflict handling.
 
@@ -18,6 +21,7 @@ SVN Tree adds a focused Subversion workflow to Visual Studio Code. It integrates
 - Repository tools for switching references, revision-graph inspection, branch and tag management, cleanup, blame, properties, locks, changelists, and patch workflows.
 - Dedicated `svn:ignore` and `svn:externals` editors, including structured externals editing for common definitions.
 - Runtime UI localization in English or Simplified Chinese.
+- Optional external diff tool support (Beyond Compare, Meld, script, etc.) for working copy and revision comparisons.
 
 ## Requirements
 
