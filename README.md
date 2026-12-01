@@ -1,4 +1,4 @@
-# SVN Tree
+# SVN Tree Plus
 > **This is a fork of [codetypess/vscode-svn-tree](https://github.com/codetypess/vscode-svn-tree).**
 > It adds support for using an **external diff tool**.
 > The change has been submitted upstream: [pull request #3](https://github.com/codetypess/vscode-svn-tree/pull/3).
