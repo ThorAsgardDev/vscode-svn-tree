@@ -1,18 +1,18 @@
 {
-  "name": "svn-tree",
-  "displayName": "SVN Tree",
+  "name": "svn-tree-plus",
+  "displayName": "SVN Tree Plus",
   "description": "SVN source control and history viewer for Visual Studio Code.",
-  "version": "1.6.5",
-  "publisher": "codetypess",
+  "version": "1.0.0",
+  "publisher": "thor-asgard-dev",
   "license": "MIT",
   "icon": "media/icon.png",
-  "homepage": "https://github.com/codetypess/vscode-svn-tree#readme",
+  "homepage": "https://github.com/ThorAsgardDev/vscode-svn-tree#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/codetypess/vscode-svn-tree.git"
+    "url": "https://github.com/ThorAsgardDev/vscode-svn-tree.git"
   },
   "bugs": {
-    "url": "https://github.com/codetypess/vscode-svn-tree/issues"
+    "url": "https://github.com/ThorAsgardDev/vscode-svn-tree/issues"
   },
   "engines": {
     "vscode": "^1.105.0"
