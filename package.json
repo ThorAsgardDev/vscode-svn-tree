@@ -2,7 +2,7 @@
   "name": "svn-tree-plus",
   "displayName": "SVN Tree Plus",
   "description": "SVN source control and history viewer for Visual Studio Code.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "publisher": "thor-asgard-dev",
   "license": "MIT",
   "icon": "media/icon.png",
